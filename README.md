@@ -4,6 +4,10 @@
 
 Milestone 5: a React/TypeScript cooperative game with a FastAPI-authoritative 2–4-player mission, timed discussion/chat, hidden plurality voting, authored consequences, and configured crisis progression. Create a mission, share its invite URL, and join with a callsign. Separate browser profiles receive separate seats; refreshes and additional tabs reuse the saved seat credential.
 
+## Project status
+
+The competition has ended. The Render backend and the competition website have been taken down. The GitHub repository is the only remaining public project resource. To play, run the game locally using the instructions below.
+
 ## Development
 
 Requires Python 3.12+ and Node 20.19+. Run from the repository root:
